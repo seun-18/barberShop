@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Navigation -->
@@ -16,9 +16,10 @@
             <div class="nav-brand">BarberPro</div>
             <ul class="nav-menu">
                 <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
                 <li><a href="#services">Services</a></li>
+                <li><a href="#reviews">Reviews</a></li>
                 <li><a href="#booking">Book Now</a></li>
-                <li><a href="#contact">Contact</a></li>
             </ul>
             <div class="hamburger">
                 <span></span>
@@ -30,44 +31,161 @@
 
     <!-- Hero Section -->
     <section class="hero" id="home">
+        <div class="hero-overlay"></div>
         <div class="hero-content">
             <h1 class="hero-title">Premium Grooming Experience</h1>
-            <p class="hero-subtitle">Book your perfect haircut with our elite barbers</p>
-            <button class="cta-button">Book Appointment</button>
-        </div>
-        <div class="hero-image">
-            <div class="barber-illustration"></div>
+            <p class="hero-subtitle">Elevate Your Style with BarberPro's Elite Barbers</p>
+            <button class="cta-button primary" onclick="scrollToSection('#booking')">Book Appointment</button>
         </div>
     </section>
 
-    <!-- Services Section -->
+    <!-- About Us Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About BarberPro</h2>
+                    <p class="about-description">
+                        Welcome to BarberPro, where tradition meets modern excellence. With over 15 years of experience in premium grooming, our team of certified master barbers is dedicated to delivering exceptional haircuts, precise fades, and personalized styling that elevates your look.
+                    </p>
+                    <p class="about-description">
+                        We believe every client deserves a premium experience in a sophisticated environment. Our barbershop combines classic barbering techniques with contemporary aesthetics, ensuring you leave feeling confident and refined.
+                    </p>
+                    <ul class="about-features">
+                        <li>✓ Expert Master Barbers</li>
+                        <li>✓ Premium Products Only</li>
+                        <li>✓ Hygienic & Sanitized</li>
+                        <li>✓ Personalized Consultations</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">📸</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Pricing Section -->
     <section class="services" id="services">
         <div class="container">
-            <h2 class="section-title">Our Services</h2>
+            <h2 class="section-title">Our Services & Pricing</h2>
+            <p class="section-subtitle">Premium grooming packages tailored to your needs</p>
             <div class="services-grid">
                 <div class="service-card">
                     <div class="service-icon">✂️</div>
                     <h3>Classic Haircut</h3>
-                    <p>Timeless styles executed with precision</p>
-                    <span class="price">$25</span>
+                    <p class="service-description">Timeless styles executed with precision and attention to detail</p>
+                    <div class="service-details">
+                        <span class="service-duration">30 mins</span>
+                        <span class="service-price">$35</span>
+                    </div>
                 </div>
+
                 <div class="service-card">
                     <div class="service-icon">💈</div>
                     <h3>Fade & Lineup</h3>
-                    <p>Sharp fades with perfect edge control</p>
-                    <span class="price">$30</span>
+                    <p class="service-description">Sharp fades with perfect edge control and premium finishing</p>
+                    <div class="service-details">
+                        <span class="service-duration">40 mins</span>
+                        <span class="service-price">$45</span>
+                    </div>
                 </div>
+
                 <div class="service-card">
                     <div class="service-icon">🧔</div>
                     <h3>Beard Grooming</h3>
-                    <p>Expert beard trimming and styling</p>
-                    <span class="price">$15</span>
+                    <p class="service-description">Expert beard trimming, shaping, and premium oil treatment</p>
+                    <div class="service-details">
+                        <span class="service-duration">20 mins</span>
+                        <span class="service-price">$25</span>
+                    </div>
                 </div>
+
                 <div class="service-card">
                     <div class="service-icon">✨</div>
+                    <h3>Premium Package</h3>
+                    <p class="service-description">Haircut + Beard Grooming + Hot Towel Treatment</p>
+                    <div class="service-details">
+                        <span class="service-duration">60 mins</span>
+                        <span class="service-price">$85</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💇</div>
                     <h3>Hair Coloring</h3>
-                    <p>Premium color treatments and highlights</p>
-                    <span class="price">$45</span>
+                    <p class="service-description">Professional color treatments with premium products</p>
+                    <div class="service-details">
+                        <span class="service-duration">45 mins</span>
+                        <span class="service-price">$65</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">👑</div>
+                    <h3>VIP Treatment</h3>
+                    <p class="service-description">Complete grooming with massage, facial, and refreshments</p>
+                    <div class="service-details">
+                        <span class="service-duration">90 mins</span>
+                        <span class="service-price">$150</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <h2 class="section-title">Client Reviews</h2>
+            <p class="section-subtitle">What our satisfied customers say about us</p>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Best barbershop in town! The attention to detail is incredible. I always leave feeling like a million bucks."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">JD</div>
+                        <div class="author-info">
+                            <h4>James Davis</h4>
+                            <p>Visited 12 times</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"The booking system is seamless! Easy to schedule online and their reminder system keeps me on track."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">MK</div>
+                        <div class="author-info">
+                            <h4>Marcus King</h4>
+                            <p>Visited 8 times</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Premium experience at a fair price. The barbers are true professionals who really care about their craft."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">RJ</div>
+                        <div class="author-info">
+                            <h4>Robert Johnson</h4>
+                            <p>Visited 15 times</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Highly recommend! They make you feel comfortable and respected. The ambiance is excellent too."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">CT</div>
+                        <div class="author-info">
+                            <h4>Christopher Taylor</h4>
+                            <p>Visited 6 times</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -75,94 +193,296 @@
 
     <!-- Booking Section -->
     <section class="booking" id="booking">
-        <div class="container booking-container">
-            <div class="booking-form-wrapper">
-                <h2 class="section-title">Book Your Appointment</h2>
-                <form class="booking-form" id="bookingForm">
-                    <div class="form-group">
-                        <label for="name">Full Name</label>
-                        <input type="text" id="name" name="name" required>
+        <div class="container">
+            <div class="booking-wrapper">
+                <div class="booking-form-container">
+                    <h2 class="section-title">Book Your Appointment</h2>
+                    <p class="section-subtitle">Select your service, date, time, and preferred barber</p>
+                    
+                    <form class="booking-form" id="bookingForm">
+                        <!-- Client Information -->
+                        <div class="form-section">
+                            <h3 class="form-section-title">Your Information</h3>
+                            
+                            <div class="form-group">
+                                <label for="clientName">Full Name *</label>
+                                <input type="text" id="clientName" name="clientName" placeholder="Enter your full name" required>
+                                <span class="form-error" id="nameError"></span>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="clientEmail">Email Address *</label>
+                                    <input type="email" id="clientEmail" name="clientEmail" placeholder="your@email.com" required>
+                                    <span class="form-error" id="emailError"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="clientPhone">Phone Number *</label>
+                                    <input type="tel" id="clientPhone" name="clientPhone" placeholder="(555) 123-4567" required>
+                                    <span class="form-error" id="phoneError"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Service Selection -->
+                        <div class="form-section">
+                            <h3 class="form-section-title">Service Selection</h3>
+                            
+                            <div class="form-group">
+                                <label for="service">Select Service *</label>
+                                <select id="service" name="service" required onchange="updateServiceInfo()">
+                                    <option value="">-- Choose a service --</option>
+                                    <option value="classic">Classic Haircut - $35 (30 mins)</option>
+                                    <option value="fade">Fade & Lineup - $45 (40 mins)</option>
+                                    <option value="beard">Beard Grooming - $25 (20 mins)</option>
+                                    <option value="premium">Premium Package - $85 (60 mins)</option>
+                                    <option value="coloring">Hair Coloring - $65 (45 mins)</option>
+                                    <option value="vip">VIP Treatment - $150 (90 mins)</option>
+                                </select>
+                                <span class="form-error" id="serviceError"></span>
+                            </div>
+
+                            <div id="serviceInfo" class="service-info hidden">
+                                <p id="serviceDescription"></p>
+                                <p><strong>Price:</strong> <span id="servicePrice"></span></p>
+                                <p><strong>Duration:</strong> <span id="serviceDuration"></span></p>
+                            </div>
+                        </div>
+
+                        <!-- Date & Time Selection -->
+                        <div class="form-section">
+                            <h3 class="form-section-title">Date & Time</h3>
+                            
+                            <div class="form-group">
+                                <label for="bookingDate">Select Date *</label>
+                                <input type="date" id="bookingDate" name="bookingDate" required onchange="generateTimeSlots()">
+                                <span class="form-error" id="dateError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Available Time Slots *</label>
+                                <div class="time-slots-container" id="timeSlotsContainer">
+                                    <p class="placeholder-text">Please select a date first</p>
+                                </div>
+                                <span class="form-error" id="timeError"></span>
+                            </div>
+                        </div>
+
+                        <!-- Barber Selection -->
+                        <div class="form-section">
+                            <h3 class="form-section-title">Choose Your Barber</h3>
+                            
+                            <div class="barber-selection" id="barberSelection">
+                                <div class="barber-option">
+                                    <input type="radio" id="barber1" name="barber" value="marcus" required>
+                                    <label for="barber1" class="barber-label">
+                                        <span class="barber-avatar">M</span>
+                                        <span class="barber-info">
+                                            <span class="barber-name">Marcus</span>
+                                            <span class="barber-specialty">Master Specialist</span>
+                                        </span>
+                                    </label>
+                                </div>
+
+                                <div class="barber-option">
+                                    <input type="radio" id="barber2" name="barber" value="james" required>
+                                    <label for="barber2" class="barber-label">
+                                        <span class="barber-avatar">J</span>
+                                        <span class="barber-info">
+                                            <span class="barber-name">James</span>
+                                            <span class="barber-specialty">Fade Specialist</span>
+                                        </span>
+                                    </label>
+                                </div>
+
+                                <div class="barber-option">
+                                    <input type="radio" id="barber3" name="barber" value="alex" required>
+                                    <label for="barber3" class="barber-label">
+                                        <span class="barber-avatar">A</span>
+                                        <span class="barber-info">
+                                            <span class="barber-name">Alex</span>
+                                            <span class="barber-specialty">Beard Expert</span>
+                                        </span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Reminders & Notifications -->
+                        <div class="form-section">
+                            <h3 class="form-section-title">Notifications</h3>
+                            
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="emailReminder" name="emailReminder" checked>
+                                    <span class="checkbox-text">Send email reminders 24 hours & 2 hours before appointment</span>
+                                </label>
+                            </div>
+
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="smsReminder" name="smsReminder" checked>
+                                    <span class="checkbox-text">Send SMS reminders 2 hours before appointment</span>
+                                </label>
+                            </div>
+
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="bookingNotification" name="bookingNotification" checked>
+                                    <span class="checkbox-text">Send me instant booking confirmation</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="cta-button primary full-width">Confirm Booking</button>
+                        <p class="form-disclaimer">* Required fields. We respect your privacy and will never share your information.</p>
+                    </form>
+                </div>
+
+                <!-- Booking Info Sidebar -->
+                <div class="booking-info-sidebar">
+                    <div class="info-card">
+                        <h3>📍 Location</h3>
+                        <p>123 Grooming Street<br>Downtown District, City 12345</p>
+                        <a href="#" class="get-directions-btn" onclick="alert('Opening Google Maps...'); return false;">Get Directions</a>
                     </div>
 
-                    <div class="form-group">
-                        <label for="email">Email Address</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="phone">Phone Number</label>
-                        <input type="tel" id="phone" name="phone" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="service">Select Service</label>
-                        <select id="service" name="service" required>
-                            <option value="">Choose a service</option>
-                            <option value="classic">Classic Haircut - $25</option>
-                            <option value="fade">Fade & Lineup - $30</option>
-                            <option value="beard">Beard Grooming - $15</option>
-                            <option value="color">Hair Coloring - $45</option>
-                        </select>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="date">Select Date</label>
-                        <input type="date" id="date" name="date" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="time">Select Time Slot</label>
-                        <div class="time-slots" id="timeSlots">
-                            <!-- Time slots will be populated by JS -->
+                    <div class="info-card">
+                        <h3>⏰ Business Hours</h3>
+                        <div class="hours-list">
+                            <div class="hours-item">
+                                <span>Monday - Friday</span>
+                                <strong>9:00 AM - 8:00 PM</strong>
+                            </div>
+                            <div class="hours-item">
+                                <span>Saturday</span>
+                                <strong>10:00 AM - 6:00 PM</strong>
+                            </div>
+                            <div class="hours-item">
+                                <span>Sunday</span>
+                                <strong>Closed</strong>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="form-group checkbox">
-                        <input type="checkbox" id="reminders" name="reminders" checked>
-                        <label for="reminders">Enable appointment reminders via email</label>
+                    <div class="info-card">
+                        <h3>📞 Contact</h3>
+                        <p><strong>Phone:</strong><br>(555) 123-4567</p>
+                        <p><strong>Email:</strong><br>hello@barberpro.com</p>
                     </div>
 
-                    <button type="submit" class="submit-button">Confirm Booking</button>
-                </form>
-            </div>
-
-            <div class="booking-info">
-                <div class="info-card">
-                    <h3>📍 Location</h3>
-                    <p>123 Grooming Street<br>Barber City, BC 12345</p>
-                </div>
-                <div class="info-card">
-                    <h3>⏰ Hours</h3>
-                    <p>Monday - Friday: 9AM - 8PM<br>Saturday: 10AM - 6PM<br>Sunday: Closed</p>
-                </div>
-                <div class="info-card">
-                    <h3>📞 Contact</h3>
-                    <p>(555) 123-4567<br>hello@barberpro.com</p>
+                    <div class="info-card highlight">
+                        <h3>✨ Pro Tips</h3>
+                        <ul>
+                            <li>Book 3+ appointments & get 10% off</li>
+                            <li>First-time clients: mention this site for $5 off</li>
+                            <li>Weekend slots fill fast - book early!</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>BarberPro</h4>
+                    <p>Premium barbershop experience with professional booking and automated reminders.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#booking">Book Now</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 BarberPro. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
     <!-- Confirmation Modal -->
     <div class="modal" id="confirmationModal">
         <div class="modal-content">
+            <button class="modal-close" onclick="closeConfirmationModal()">&times;</button>
             <div class="modal-header">
-                <h2>Booking Confirmed! ✓</h2>
-                <button class="close-modal">&times;</button>
+                <div class="success-icon">✓</div>
+                <h2>Booking Confirmed!</h2>
             </div>
             <div class="modal-body">
-                <div class="confirmation-details">
-                    <p><strong>Name:</strong> <span id="confirmName"></span></p>
-                    <p><strong>Service:</strong> <span id="confirmService"></span></p>
-                    <p><strong>Date:</strong> <span id="confirmDate"></span></p>
-                    <p><strong>Time:</strong> <span id="confirmTime"></span></p>
-                    <p><strong>Email:</strong> <span id="confirmEmail"></span></p>
+                <div class="confirmation-section">
+                    <h3>Appointment Details</h3>
+                    <div class="confirmation-details">
+                        <div class="detail-row">
+                            <span class="detail-label">Name:</span>
+                            <span class="detail-value" id="confirmName"></span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Service:</span>
+                            <span class="detail-value" id="confirmService"></span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Date:</span>
+                            <span class="detail-value" id="confirmDate"></span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Time:</span>
+                            <span class="detail-value" id="confirmTime"></span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Barber:</span>
+                            <span class="detail-value" id="confirmBarber"></span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Price:</span>
+                            <span class="detail-value" id="confirmPrice"></span>
+                        </div>
+                    </div>
                 </div>
-                <div class="reminder-message" id="reminderMessage"></div>
+
+                <div class="confirmation-section">
+                    <h3>What's Next?</h3>
+                    <div class="next-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <p><strong>Booking Confirmation</strong><br>Details sent to <strong id="confirmEmailDisplay"></strong></p>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <p><strong>24-Hour Reminder</strong><br>Email & SMS reminder sent before your appointment</p>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <p><strong>2-Hour Reminder</strong><br>Quick SMS reminder to ensure you don't miss your slot</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="confirmation-section">
+                    <h3>Barber Notification</h3>
+                    <p class="notification-text">✓ Detailed booking form automatically sent to your barber via email</p>
+                </div>
             </div>
             <div class="modal-footer">
-                <button class="secondary-button close-modal">Close</button>
-                <button class="primary-button" id="viewCalendar">View in Calendar</button>
+                <button class="cta-button secondary" onclick="closeConfirmationModal()">Close</button>
+                <button class="cta-button primary" onclick="downloadBookingConfirmation()">Download Confirmation</button>
             </div>
         </div>
     </div>
@@ -170,9 +490,7 @@
     <!-- Toast Notification -->
     <div class="toast" id="toast"></div>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    <!-- Scripts -->
     <script src="script.js"></script>
 </body>
 </html>
